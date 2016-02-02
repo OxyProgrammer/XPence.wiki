@@ -1,2 +1,1 @@
-XPence is a transactional tracking tool.
-More coming soon...
+
